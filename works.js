@@ -47,7 +47,7 @@ const worksData = [
             { "title": "異人"},
             { "title": "信号機と相席純喫茶","external": true,"children":
                 [
-                    { "title": "漫画", "url": "singouki_comic.html"}
+                    { "title": "漫画", "url": "comic/20260801.html"}
                 ]
              },
             { "title": "コスモ ✧ ルール", "url": "https://scrapbox.io/hic-shi/%E3%80%90%E3%82%B3%E3%82%B9%E3%83%A2_%E2%9C%A6_%E3%83%AB%E3%83%BC%E3%83%AB%E3%80%91"}
